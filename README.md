@@ -444,8 +444,8 @@ MIT
 
 ## 👤 Author
 
-Saurav Omar
-Email: sauravo@zeta.tech
+sauravomar01
+Email: sauravomar01@gmail.com
 
 ---
 
